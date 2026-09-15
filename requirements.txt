@@ -1,0 +1,10 @@
+google-genai
+dotenv
+ollama
+langchain-ollama
+langchain
+sounddevice 
+soundfile 
+faster-whisper
+piper-tts
+silero-vad
