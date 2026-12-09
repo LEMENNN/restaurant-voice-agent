@@ -1,10 +1,9 @@
-google-genai
-dotenv
 ollama
-langchain-ollama
 langchain
-sounddevice 
-soundfile 
+langchain-ollama
+sounddevice
+soundfile
+numpy
 faster-whisper
 piper-tts
 silero-vad
